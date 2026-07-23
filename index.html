@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal Portfolio of Alex Johnson — Web Developer skilled in HTML, CSS, and JavaScript." />
+  <title>Alex Johnson — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-logo">Alex Johnson</div>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="#about"    class="nav-link">About</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#contact"  class="nav-link">Contact</a></li>
+      <li><a href="notes.html"    style="color:#86efac;">Notes App</a></li>
+      <li><a href="products.html" style="color:#fbbf24;">Shop</a></li>
+    </ul>
+    <button class="hamburger" onclick="toggleNav()">&#9776;</button>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero" id="home">
+    <div class="container">
+      <p style="color:#60a5fa;font-size:.9rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;margin-bottom:14px;">👋 Hello, I'm</p>
+      <h1 class="hero-name"><span>Alex</span> Johnson</h1>
+      <p class="hero-role">Frontend Web Developer &mdash; HTML &bull; CSS &bull; JavaScript</p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact"  class="btn btn-outline" style="border-color:rgba(255,255,255,.4);color:#fff;">Contact Me</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="container">
+      <span class="section-label">About Me</span>
+      <h2 class="section-title">Who I Am</h2>
+      <p class="section-subtitle">Passionate developer with a love for building clean, functional web experiences.</p>
+
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I'm a frontend web developer who enjoys creating responsive and user-friendly websites.
+            I have hands-on experience with HTML, CSS, and JavaScript, and I love turning ideas into
+            working, beautiful web pages.
+          </p>
+          <p>
+            I believe in writing clean, well-structured code. I'm always learning new technologies
+            and best practices to improve my skills and deliver better results.
+          </p>
+          <p>
+            When I'm not coding, I enjoy reading about design, exploring new frameworks, and
+            contributing to open-source projects.
+          </p>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:6px;">
+            <span class="badge badge-blue">HTML5</span>
+            <span class="badge badge-blue">CSS3</span>
+            <span class="badge badge-blue">JavaScript</span>
+            <span class="badge badge-green">Responsive Design</span>
+            <span class="badge badge-purple">DOM Manipulation</span>
+            <span class="badge badge-orange">API Integration</span>
+          </div>
+        </div>
+
+        <div>
+          <h3 style="font-size:1rem;font-weight:700;margin-bottom:14px;color:#0f172a;">Skill Levels</h3>
+          <div class="skills-grid">
+            <div class="skill-item">
+              <div class="skill-name">HTML</div>
+              <div class="skill-bar"><div class="skill-fill" style="width:92%"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-name">CSS</div>
+              <div class="skill-bar"><div class="skill-fill" style="width:85%"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-name">JavaScript</div>
+              <div class="skill-bar"><div class="skill-fill" style="width:78%"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-name">Responsive Design</div>
+              <div class="skill-bar"><div class="skill-fill" style="width:88%"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-name">API Integration</div>
+              <div class="skill-bar"><div class="skill-fill" style="width:70%"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-name">Git / Version Control</div>
+              <div class="skill-bar"><div class="skill-fill" style="width:65%"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section section-alt" id="projects">
+    <div class="container">
+      <span class="section-label">My Work</span>
+      <h2 class="section-title">Projects</h2>
+      <p class="section-subtitle">A selection of projects built during this internship task series.</p>
+
+      <div class="projects-grid">
+
+        <div class="project-card">
+          <div class="project-icon">🌐</div>
+          <h3>Web Dev Basics</h3>
+          <p>A showcase of HTML fundamentals — headings, paragraphs, images, and links with live code demos.</p>
+          <div class="project-tags">
+            <span class="badge badge-blue">HTML</span>
+            <span class="badge badge-gray">CSS</span>
+          </div>
+          <a href="../Task1/index.html" class="project-link">View Project →</a>
+        </div>
+
+        <div class="project-card">
+          <div class="project-icon">📋</div>
+          <h3>Contact Form + To-Do App</h3>
+          <p>A contact form with JS validation and a dynamic to-do list with filter and delete functionality.</p>
+          <div class="project-tags">
+            <span class="badge badge-blue">HTML</span>
+            <span class="badge badge-gray">CSS</span>
+            <span class="badge badge-orange">JS</span>
+          </div>
+          <a href="../Task2/index.html" class="project-link">View Project →</a>
+        </div>
+
+        <div class="project-card">
+          <div class="project-icon">🧠</div>
+          <h3>Quiz + API Fetch</h3>
+          <p>An interactive quiz with score tracking and a live joke fetcher using a public REST API.</p>
+          <div class="project-tags">
+            <span class="badge badge-orange">JS</span>
+            <span class="badge badge-green">Fetch API</span>
+          </div>
+          <a href="../Task3/index.html" class="project-link">View Project →</a>
+        </div>
+
+        <div class="project-card">
+          <div class="project-icon">📝</div>
+          <h3>Notes App</h3>
+          <p>A note-taking app where notes are saved and retrieved from the browser's localStorage.</p>
+          <div class="project-tags">
+            <span class="badge badge-orange">JS</span>
+            <span class="badge badge-purple">localStorage</span>
+          </div>
+          <a href="notes.html" class="project-link">View Project →</a>
+        </div>
+
+        <div class="project-card">
+          <div class="project-icon">🛒</div>
+          <h3>Product Listing Page</h3>
+          <p>A product page with category filtering, price sorting, and live search functionality.</p>
+          <div class="project-tags">
+            <span class="badge badge-blue">HTML</span>
+            <span class="badge badge-gray">CSS</span>
+            <span class="badge badge-orange">JS</span>
+          </div>
+          <a href="products.html" class="project-link">View Project →</a>
+        </div>
+
+        <div class="project-card">
+          <div class="project-icon">📱</div>
+          <h3>Responsive Portfolio</h3>
+          <p>This very portfolio — a fully responsive multi-section website built with HTML, CSS, and JavaScript.</p>
+          <div class="project-tags">
+            <span class="badge badge-blue">HTML</span>
+            <span class="badge badge-gray">CSS</span>
+            <span class="badge badge-orange">JS</span>
+          </div>
+          <a href="#home" class="project-link">You're here →</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact">
+    <div class="container">
+      <span class="section-label">Get In Touch</span>
+      <h2 class="section-title">Contact Me</h2>
+      <p class="section-subtitle">Have a project in mind? Fill out the form and I'll get back to you.</p>
+
+      <div class="contact-grid">
+
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="contact-item-icon">📧</div>
+            <div>
+              <div class="contact-item-label">Email</div>
+              <div class="contact-item-value">alex.johnson@email.com</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">📍</div>
+            <div>
+              <div class="contact-item-label">Location</div>
+              <div class="contact-item-value">New Delhi, India</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">💼</div>
+            <div>
+              <div class="contact-item-label">Status</div>
+              <div class="contact-item-value" style="color:#16a34a;">Available for work</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">🌐</div>
+            <div>
+              <div class="contact-item-label">LinkedIn</div>
+              <div class="contact-item-value">linkedin.com/in/alexjohnson</div>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" onsubmit="submitContact(event)">
+          <div class="form-group">
+            <label for="c-name">Your Name</label>
+            <input type="text" id="c-name" placeholder="John Doe" required />
+          </div>
+          <div class="form-group">
+            <label for="c-email">Email Address</label>
+            <input type="email" id="c-email" placeholder="john@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="c-subject">Subject</label>
+            <input type="text" id="c-subject" placeholder="Project Inquiry" />
+          </div>
+          <div class="form-group">
+            <label for="c-message">Message</label>
+            <textarea id="c-message" placeholder="Tell me about your project…" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;">Send Message</button>
+          <p id="contact-success" style="display:none;color:#16a34a;font-size:.9rem;margin-top:10px;text-align:center;">
+            ✅ Message sent! I'll get back to you soon.
+          </p>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>© 2025 Alex Johnson &mdash; Built with HTML, CSS &amp; JavaScript &nbsp;|&nbsp;
+      <a href="notes.html">Notes App</a> &nbsp;|&nbsp;
+      <a href="products.html">Shop</a>
+    </p>
+  </footer>
+
+  <script>
+    // Hamburger
+    function toggleNav() {
+      document.getElementById("nav-menu").classList.toggle("open");
+    }
+
+    // Contact form
+    function submitContact(e) {
+      e.preventDefault();
+      document.getElementById("contact-success").style.display = "block";
+      e.target.reset();
+      setTimeout(() => {
+        document.getElementById("contact-success").style.display = "none";
+      }, 4000);
+    }
+
+    // Active nav link on scroll
+    const sections = document.querySelectorAll("section[id], header[id]");
+    const navLinks = document.querySelectorAll(".nav-link");
+    window.addEventListener("scroll", function () {
+      let current = "";
+      sections.forEach(sec => {
+        if (window.scrollY >= sec.offsetTop - 80) current = sec.id;
+      });
+      navLinks.forEach(link => {
+        link.classList.remove("active");
+        if (link.getAttribute("href") === "#" + current) link.classList.add("active");
+      });
+    });
+
+    // Close nav on link click
+    document.querySelectorAll(".nav-link").forEach(link => {
+      link.addEventListener("click", () => {
+        document.getElementById("nav-menu").classList.remove("open");
+      });
+    });
+  </script>
+
+</body>
+</html>

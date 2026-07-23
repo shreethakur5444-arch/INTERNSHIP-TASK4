@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Notes App with localStorage — create, edit, and delete notes that persist in your browser." />
+  <title>Notes App — Task 4</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-logo">📝 Notes App</div>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="index.html">Portfolio</a></li>
+      <li><a href="notes.html" class="active">Notes</a></li>
+      <li><a href="products.html">Shop</a></li>
+    </ul>
+    <button class="hamburger" onclick="document.getElementById('nav-menu').classList.toggle('open')">&#9776;</button>
+  </nav>
+
+  <!-- APP LAYOUT -->
+  <div class="notes-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="notes-sidebar">
+      <div class="sidebar-header">
+        <h2>My Notes</h2>
+        <input
+          type="text"
+          class="sidebar-search"
+          id="search-input"
+          placeholder="🔍 Search notes…"
+          oninput="searchNotes(this.value)"
+        />
+        <button class="btn btn-primary" style="width:100%;margin-top:10px;padding:9px;" onclick="createNote()">
+          + New Note
+        </button>
+      </div>
+
+      <ul class="notes-list" id="notes-list">
+        <!-- Note items injected by JS -->
+      </ul>
+    </aside>
+
+    <!-- EDITOR -->
+    <main class="notes-editor" id="notes-editor">
+
+      <!-- Toolbar (shown when note is open) -->
+      <div class="editor-toolbar" id="editor-toolbar" style="display:none;">
+        <h3 id="toolbar-date">Last edited: —</h3>
+        <div class="editor-actions">
+          <button class="btn btn-green" onclick="saveNote()" id="save-btn">💾 Save</button>
+          <button class="btn btn-red"   onclick="deleteNote()" id="delete-btn">🗑️ Delete</button>
+        </div>
+      </div>
+
+      <!-- Writing area (shown when note is open) -->
+      <div class="editor-area" id="editor-area" style="display:none;">
+        <input type="text" id="note-title-input" placeholder="Note title…" oninput="markDirty()" />
+        <textarea id="note-body-input" placeholder="Start writing your note here…" oninput="markDirty()"></textarea>
+      </div>
+
+      <!-- Placeholder (shown when no note is selected) -->
+      <div class="editor-placeholder" id="editor-placeholder">
+        <div class="ph-icon">📄</div>
+        <p style="font-size:1rem;font-weight:600;margin-bottom:6px;">No note selected</p>
+        <p style="font-size:.9rem;">Click "+ New Note" to create one, or select a note from the sidebar.</p>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>Notes App — data saved in <code>localStorage</code> &nbsp;|&nbsp; <a href="index.html">Back to Portfolio</a></p>
+  </footer>
+
+  <script src="notes.js"></script>
+</body>
+</html>
